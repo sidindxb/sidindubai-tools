@@ -1,0 +1,9 @@
+/*
+!/index.html
+!/about/
+!/book/
+!/sid-assets/
+!/tools/
+**/.*
+**/.*/**
+node_modules/
