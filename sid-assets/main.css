@@ -9,3 +9,11 @@
 html{scroll-padding-top:24px}.hero img{width:105%;margin-left:-5%}.hero .actions{margin-top:28px;gap:26px}.feature,.choice{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:7%;padding:38px;background:#121212;color:white;margin:0 0 44px}.feature b{color:var(--gold);font-size:.92rem;letter-spacing:.04em}.feature p{color:#eee}.feature h2{margin-top:16px}.feature .btn:hover{color:#111;background:#fff}.chapters a{display:flex;gap:20px;padding:16px 0;text-decoration:none;border-bottom:1px solid #555}.chapters a:hover{text-decoration:underline}.chapters h3{margin:0 0 12px}.choice{grid-template-columns:1fr auto;background:#f7f5ed;color:#111;margin:16px 0 0;padding:26px;gap:16px}.choice h3{margin-top:0}.choice p{margin-bottom:0}[data-panel]{background:white;border:1px solid #222}[data-panel]:hover,[data-panel][aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:black}.band a{white-space:nowrap}.bio img{width:100%;margin:auto}#money{display:block}
 @media(max-width:780px){.choice,.feature{display:block;padding:22px}.choice a,.chapters{margin-top:26px}.hero img{margin:0;width:100%}.hero .actions{display:flex;text-align:left;gap:14px}.hero h1 br{display:none}.hero h1 br:after{content:" "}.actions[data-panel]{gap:8px}.hero h1{font-size:clamp(38px,10.3vw,60px)}.hero .link{font-size:.93rem}nav .navlink{font-size:clamp(12px,3.35vw,16px)}#money button{flex:1;padding:12px 8px;font-size:.95rem}}
 @media(max-width:780px){nav{grid-template-columns:repeat(4,max-content);column-gap:0}nav .navlink{white-space:nowrap;font-size:clamp(12px,3.45vw,16px)}}
+
+.social{display:flex;align-items:center;gap:3px;margin-top:18px;font-size:1rem;font-weight:700}
+.social span{display:flex;align-items:center;gap:14px;margin-right:6px}
+.social span::after{content:"";background:var(--gold);width:36px;height:3px}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:8px;transition:background .18s}
+.social a:hover,.social a:focus-visible{background:var(--gold)}
+.social svg{width:24px;height:24px;background:none;stroke:none;fill:currentColor}
+@media(max-width:780px){.social{margin-top:12px}}
