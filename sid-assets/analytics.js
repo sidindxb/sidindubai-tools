@@ -101,10 +101,16 @@
     if (host === 'topmate.io' && services[path]) {
       gtag('event', 'topmate_click', {service_name: services[path]});
     } else if (host === 'youtube.com' && path === '/watch') {
-      gtag('event', 'video_click', {video_name: 'dubai_software_jobs'});
+      const videos = {
+        J1Xj2BaNxac: 'dubai_software_jobs', tVFwCICGLRY: 'applying_from_india',
+        'bZz8Z-jSSmE': 'seven_dubai_jobs', ckCFVUSKMbc: 'visit_visa_budget',
+        kwPd_wVcEDA: 'cost_of_living'
+      };
+      const video = url.searchParams.get('v');
+      if (Object.hasOwn(videos, video)) gtag('event', 'video_click', {video_name: videos[video]});
     } else if (['youtube.com','instagram.com','linkedin.com'].includes(host)) {
       gtag('event', 'social_click', {network: host});
-    } else if (host === 'sidindubai.com' && path === '/book') {
+    } else if (host === 'sidindubai.com' && (path === '/book' || url.hash === '#calls')) {
       gtag('event', 'booking_interest');
     } else if (host === 'sidindubai.com' && /^\/tools\/(mortgage-calculator|dubai-vs-india-salary)$/.test(path)) {
       gtag('event', 'calculator_open', {calculator_name: path.split('/').pop()});
